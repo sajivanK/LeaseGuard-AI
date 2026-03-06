@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pdfplumber
+python-multipart
+pydantic
+google-generativeai
+sentence-transformers
+torch
+faiss-cpu
+numpy
+openai
